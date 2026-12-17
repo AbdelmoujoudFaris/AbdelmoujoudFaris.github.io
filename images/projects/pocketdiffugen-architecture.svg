@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="PocketDiffuGEN workflow schematic">
+<defs>
+  <style>
+    .bg{fill:#FAF9F9}
+    .card{fill:#FFFFFF;stroke:#E9E2E2;stroke-width:1.5}
+    .card2{fill:#FFF7F7;stroke:#E7CACA;stroke-width:1.5}
+    .title{font:700 22px Arial, Helvetica, sans-serif;fill:#1A1A1A}
+    .sub{font:500 14px Arial, Helvetica, sans-serif;fill:#6B5E5F}
+    .label{font:700 15px Arial, Helvetica, sans-serif;fill:#1A1A1A}
+    .small{font:500 12px Arial, Helvetica, sans-serif;fill:#5A4A4B}
+    .accent{fill:#8E1B24}
+    .arrow{stroke:#8E1B24;stroke-width:2.2;fill:none;marker-end:url(#m)}
+    .arrow2{stroke:#B8AFAF;stroke-width:1.8;fill:none;marker-end:url(#m2);stroke-dasharray:6 5}
+  </style>
+  <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8E1B24"/></marker>
+  <marker id="m2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#B8AFAF"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="620"/>
+<text class="title" x="40" y="48">PocketDiffuGEN ? structure-based 3D molecular generation workflow (schematic)</text>
+<text class="sub" x="40" y="72">High-level research framework overview. Components shown as workflow modules; status may vary by module (active development).</text>
+
+<!-- inputs -->
+<rect class="card" x="40" y="120" rx="14" ry="14" width="220" height="110"/>
+<text class="label" x="70" y="155">Protein structure</text>
+<text class="small" x="70" y="180">Target / complex input</text>
+<text class="small" x="70" y="200">Pocket definition</text>
+
+<rect class="card" x="40" y="280" rx="14" ry="14" width="220" height="110"/>
+<text class="label" x="70" y="315">Pocket preparation</text>
+<text class="small" x="70" y="340">Detection / extraction</text>
+<text class="small" x="70" y="360">Binding-site conditioning</text>
+
+<!-- model -->
+<rect class="card2" x="330" y="170" rx="16" ry="16" width="280" height="170"/>
+<text class="label" x="360" y="210">E(3)-equivariant diffusion</text>
+<text class="small" x="360" y="236">Pocket-conditioned 3D generation</text>
+<text class="small" x="360" y="258">Atom/coordinate denoising</text>
+<text class="small" x="360" y="280">Chemistry-aware sampling</text>
+<text class="small" x="360" y="314" fill="#8E1B24">Core generative module</text>
+
+<!-- generated molecules -->
+<rect class="card" x="680" y="120" rx="14" ry="14" width="220" height="110"/>
+<text class="label" x="710" y="155">3D candidate molecules</text>
+<text class="small" x="710" y="180">Generated conformations</text>
+<text class="small" x="710" y="200">Pose-ready structures</text>
+
+<!-- evaluation -->
+<rect class="card" x="680" y="280" rx="14" ry="14" width="220" height="110"/>
+<text class="label" x="710" y="315">Cheminformatics checks</text>
+<text class="small" x="710" y="340">Validity / geometry</text>
+<text class="small" x="710" y="360">Drug-likeness / SA</text>
+
+<!-- downstream -->
+<rect class="card" x="960" y="90" rx="14" ry="14" width="200" height="95"/>
+<text class="label" x="985" y="125">Docking</text>
+<text class="small" x="985" y="148">AutoDock Vina / GNINA</text>
+<text class="small" x="985" y="168">Pose scoring</text>
+
+<rect class="card" x="960" y="210" rx="14" ry="14" width="200" height="95"/>
+<text class="label" x="985" y="245">Interaction analysis</text>
+<text class="small" x="985" y="268">PLIP protein?ligand</text>
+<text class="small" x="985" y="288">Contact profiling</text>
+
+<rect class="card" x="960" y="330" rx="14" ry="14" width="200" height="95"/>
+<text class="label" x="985" y="365">ADMET / prioritization</text>
+<text class="small" x="985" y="388">Drug-likeness, ADMET</text>
+<text class="small" x="985" y="408">Retrosynthesis context</text>
+
+<rect class="card" x="960" y="450" rx="14" ry="14" width="200" height="95"/>
+<text class="label" x="985" y="485">MD validation</text>
+<text class="small" x="985" y="508">GROMACS stability checks</text>
+<text class="small" x="985" y="528">Selected candidates</text>
+
+<!-- optimization loop -->
+<rect class="card" x="430" y="430" rx="14" ry="14" width="260" height="90"/>
+<text class="label" x="460" y="465">Optimization loop</text>
+<text class="small" x="460" y="488">RL / feedback-guided refinement</text>
+<text class="small" x="460" y="508">(experimental/planned depending on module)</text>
+
+<!-- arrows -->
+<path class="arrow" d="M260 175 L330 220"/>
+<path class="arrow" d="M260 335 L330 290"/>
+<path class="arrow" d="M610 230 L680 175"/>
+<path class="arrow" d="M610 280 L680 335"/>
+<path class="arrow" d="M900 170 L960 140"/>
+<path class="arrow" d="M900 200 L960 255"/>
+<path class="arrow" d="M900 340 L960 375"/>
+<path class="arrow" d="M1060 425 L1060 450"/>
+<path class="arrow2" d="M960 500 L690 500"/>
+<path class="arrow2" d="M560 430 L560 340"/>
+<text class="small" x="740" y="520" fill="#6B5E5F">Feedback / selection</text>
+
+<!-- legend -->
+<rect x="40" y="470" width="14" height="14" rx="3" fill="#FFF7F7" stroke="#E7CACA"/>
+<text class="small" x="62" y="482">Core generative module</text>
+<rect x="40" y="494" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#E9E2E2"/>
+<text class="small" x="62" y="506">Input / evaluation / downstream workflow module</text>
+<line x1="40" y1="532" x2="75" y2="532" class="arrow2"/>
+<text class="small" x="82" y="536">Optional feedback/optimization path</text>
+</svg>

@@ -1,0 +1,86 @@
+- name: "PocketDiffuGEN"
+  featured: true
+  status: "Under active development"
+  category: "Generative molecular design / structure-based drug design"
+  description: "Research framework for structure-based drug design using E(3)-equivariant diffusion models to generate 3D molecules conditioned on protein binding pockets."
+  tags: ["Python", "PyTorch", "PyTorch Geometric", "RDKit", "GNINA", "AutoDock Vina", "PLIP", "GROMACS"]
+  url: "/projects/pocketdiffugen/"
+  repo_url: "https://github.com/AbdelmoujoudFaris/PocketDiffuGen"
+  internal: true
+  cta: "Project details"
+  image: "/assets/images/projects/pocketdiffugen.webp"
+  image_alt: "Conceptual cover illustration for PocketDiffuGEN showing a protein pocket guiding 3D drug discovery"
+
+
+- name: "KinasePocket AI"
+  featured: false
+  status: "Public repository"
+  category: "Structural bioinformatics / AI"
+  description: "AI-assisted kinase pocket analysis and structure-guided molecular design workflow (public repository available)."
+  tags: ["Kinase", "AI", "Structural Bioinformatics"]
+  url: "https://github.com/AbdelmoujoudFaris/KinasePocketAI"
+  internal: false
+  cta: "Repository"
+  image: "/assets/images/projects/kinasepocket-ai.webp"
+  image_alt: "Conceptual cover illustration for KinasePocket AI showing a neural network and a luminous molecular pocket"
+
+- name: "pySKAI"
+  featured: false
+  status: "Public details limited"
+  category: "Scientific software / AI-assisted molecular visualisation"
+  description: "AI-assisted molecular visualisation and natural-language control of PyMOL through Claude Code CLI and an MCP bridge."
+  tags: ["Python", "PyMOL", "MCP", "Claude Code CLI", "AI"]
+  url: "/projects/pyskai/"
+  internal: true
+  cta: "Project details"
+  image: "/assets/images/projects/pyskai.webp"
+  image_alt: "Conceptual cover illustration for pySKAI showing a Python AI structural bioinformatics pipeline"
+
+- name: "Data2Discovery"
+  featured: false
+  status: "Public details limited"
+  category: "Multi-omics / bioinformatics"
+  description: "Multi-omics data integration, statistical analysis, biological network analysis, and scientific visualisation workflow."
+  tags: ["Multi-Omics", "Bioinformatics", "Networks", "Visualisation"]
+  url: "/projects/data2discovery/"
+  internal: true
+  cta: "Project details"
+  image: "/assets/images/projects/data2discovery.webp"
+  image_alt: "Conceptual cover illustration for Data2Discovery showing an integrated multi-omics analysis platform"
+
+- name: "ADMET Analyzer"
+  featured: false
+  status: "Public repository"
+  category: "Cheminformatics / drug discovery"
+  description: "Python tool for ADMET property prediction and analysis to support compound prioritization in drug-discovery workflows."
+  tags: ["Python", "ADMET", "Drug Discovery"]
+  url: "https://github.com/AbdelmoujoudFaris/ADMET_Analyzer"
+  internal: false
+  cta: "Repository"
+  image: "/assets/images/projects/admet-analyzer.webp"
+  image_alt: "Conceptual cover illustration for ADMET Analyzer showing a molecular journey through ADMET evaluation"
+
+- name: "OmicsCloudFlow"
+  featured: false
+  status: "Public details limited"
+  category: "Multi-omics / cloud bioinformatics workflows"
+  description: "Cloud-oriented bioinformatics workflows for multi-omics data processing, analysis, and reproducible execution."
+  tags: ["Multi-Omics", "Cloud", "Workflows", "Bioinformatics"]
+  url: "/projects/omicscloudflow/"
+  internal: true
+  cta: "Project details"
+  image: "/assets/images/projects/omicscloudflow.webp"
+  image_alt: "Conceptual cover illustration for OmicsCloudFlow showing cloud-based multi-omics integration and workflows"
+
+- name: "gmx_MMPBSA"
+  featured: false
+  status: "Public fork / contribution context"
+  category: "Molecular dynamics / binding free energy"
+  description: "Molecular dynamics trajectory analysis and MM-PBSA/MM-GBSA binding free-energy calculations and energy decomposition for GROMACS workflows (public fork/contribution context; upstream project by Valdes-Tresanco et al.)."
+  tags: ["GROMACS", "MM-PBSA", "MM-GBSA", "Molecular Dynamics"]
+  url: "/projects/gmx-mmpbsa/"
+  repo_url: "https://github.com/AbdelmoujoudFaris/gmx_MMPBSA"
+  internal: true
+  cta: "Project details"
+  image: ""
+  image_alt: ""

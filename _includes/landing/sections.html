@@ -1,100 +1,58 @@
 {% include base_path %}
 {% assign p = site.data.profile %}
 
-<main class="lp-main">
-
   <!-- About -->
   <section class="lp-section" id="about">
-    <div class="lp-section__inner">
-      <h2 class="lp-section__heading"><span aria-hidden="true">👤</span> About</h2>
-      <div class="lp-card lp-about-card">
-        {{ p.about | markdownify }}
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section class="lp-section" id="experience">
-    <div class="lp-section__inner">
-      <h2 class="lp-section__heading"><span aria-hidden="true">💼</span> Experience</h2>
-      <div class="lp-timeline">
-        {% for job in p.experience %}
-          <div class="lp-card lp-timeline__item">
-            <div class="lp-timeline__head">
-              <h3>{{ job.role }}</h3>
-              <div class="lp-timeline__meta">
-                {% if job.logo %}
-                  <button type="button" class="lp-timeline__logo" aria-label="View {{ job.org }} logo larger">
-                    <img src="{{ base_path }}{{ job.logo }}" alt="" loading="lazy" />
-                  </button>
-                {% endif %}
-                <span class="lp-timeline__period">{{ job.period }}</span>
-              </div>
-            </div>
-            <p class="lp-timeline__org">{{ job.org }}</p>
-            {% if job.points %}
-              <ul>
-                {% for point in job.points %}<li>{{ point }}</li>{% endfor %}
-              </ul>
-            {% endif %}
-          </div>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
-
-  <!-- Education -->
-  <section class="lp-section" id="education">
-    <div class="lp-section__inner">
-      <h2 class="lp-section__heading"><span aria-hidden="true">🎓</span> Education</h2>
-      <div class="lp-timeline">
-        {% for edu in p.education %}
-          <div class="lp-card lp-timeline__item">
-            <div class="lp-timeline__head">
-              <h3>{{ edu.degree }}</h3>
-              <div class="lp-timeline__meta">
-                {% if edu.logo %}
-                  <button type="button" class="lp-timeline__logo" aria-label="View {{ edu.institution }} logo larger">
-                    <img src="{{ base_path }}{{ edu.logo }}" alt="" loading="lazy" />
-                  </button>
-                {% endif %}
-                <span class="lp-timeline__period">{{ edu.period }}</span>
-              </div>
-            </div>
-            <p class="lp-timeline__org">{{ edu.institution }}</p>
-          </div>
-        {% endfor %}
+    <div class="lp-card lp-section__inner">
+      <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-user"></i></span> About</h2>
+      <div class="lp-about-card">
+        <p>I am a computational scientist with a PhD in computational chemistry (molecular modelling and cheminformatics), working at the intersection of artificial intelligence, structural bioinformatics, cheminformatics, and drug discovery. My work combines molecular simulations, machine learning, biological data analysis, and scientific software development to investigate complex biological systems and support molecular discovery.</p>
+        <p>My experience spans small-molecule drug discovery, protein?ligand and protein?protein interactions, peptide modelling, antifungal research, antibody-related structural modelling, and computational approaches to biological data integration. I develop reproducible computational workflows that connect molecular representations, structural information, biological datasets, predictive modelling, and simulation-based validation.</p>
+        <p>Beyond academic research, I design scientific software and computational frameworks to automate complex analyses, improve reproducibility, and translate research methodologies into practical computational tools. This includes open-source work such as <a href="https://github.com/AbdelmoujoudFaris/Data2Discovery" target="_blank" rel="noopener">Data2Discovery</a>, a no-code multi-omics analysis platform for transcriptomics, metabolomics, integration, and network analysis.</p>
       </div>
     </div>
   </section>
 
   <!-- Research -->
   <section class="lp-section" id="research">
-    <div class="lp-section__inner">
-      <h2 class="lp-section__heading"><span aria-hidden="true">🧬</span> Research</h2>
-      <div class="lp-card">
-        <div class="lp-tag-row">
-          {% for interest in p.research_interests %}
-            <span class="lp-tag">{{ interest }}</span>
-          {% endfor %}
+    <div class="lp-card lp-section__inner">
+      <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-microscope"></i></span> Research Focus</h2>
+      <div class="lp-focus-grid">
+        <div class="lp-card lp-focus-card">
+          <h3>Computational Chemistry &amp; Molecular Modelling</h3>
+          <p>Molecular docking, molecular dynamics, conformational analysis, free-energy calculations, QSAR/QSPR, pharmacophore modelling, and structure/ligand-based drug design.</p>
         </div>
-        {% if p.research_note %}<p class="lp-research-note">{{ p.research_note }}</p>{% endif %}
-        {% if site.author.googlescholar %}
-          <a class="lp-inline-link" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">
-            View publications on Google Scholar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-          </a>
-        {% endif %}
+        <div class="lp-card lp-focus-card">
+          <h3>Molecular AI &amp; Machine Learning</h3>
+          <p>Molecular representation learning, ML/DL for property prediction, graph-based models, explainable AI, and data-driven compound prioritization in discovery workflows.</p>
+        </div>
+        <div class="lp-card lp-focus-card">
+          <h3>Structural Bioinformatics &amp; Protein AI</h3>
+          <p>Protein structure prediction, protein?protein/protein?ligand interactions, AlphaFold-based modelling, protein language model embeddings, and antibody/peptide modelling.</p>
+        </div>
+        <div class="lp-card lp-focus-card">
+          <h3>Bioinformatics &amp; Multi-Omics</h3>
+          <p>RNA-seq and gene expression analysis, differential expression, pathway enrichment, biological network analysis, and integration of biological datasets for target-oriented research.</p>
+        </div>
+        <div class="lp-card lp-focus-card">
+          <h3>Computer-Aided Drug Discovery</h3>
+          <p>Virtual screening, ADMET prediction, hit-to-lead support, natural-product screening, and reproducible computational pipelines for medicinal chemistry decision-making.</p>
+        </div>
+        <div class="lp-card lp-focus-card">
+          <h3>Scientific Software Engineering</h3>
+          <p>Python/R tools, workflow automation, reproducible environments, interactive scientific apps, and maintainable research software for computational science.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Projects -->
   <section class="lp-section" id="projects">
-    <div class="lp-section__inner">
-      <h2 class="lp-section__heading"><span aria-hidden="true">🧪</span> Projects</h2>
+    <div class="lp-card lp-section__inner">
+      <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-code"></i></span> Selected Scientific Software</h2>
       <div class="lp-grid">
         {% for project in p.projects %}
-          <div class="lp-card lp-project-card">
+          <article class="lp-card lp-project-card">
             <h3>{{ project.name }}</h3>
             <p>{{ project.description }}</p>
             {% if project.tags %}
@@ -102,19 +60,170 @@
                 {% for tag in project.tags %}<span class="lp-tag lp-tag--sm">{{ tag }}</span>{% endfor %}
               </div>
             {% endif %}
-            {% if project.url %}
-              <a class="lp-inline-link" href="{{ project.url }}" target="_blank" rel="noopener">View project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            {% endif %}
-          </div>
+            <div class="lp-project-meta">
+              <span class="lp-status">Open Source</span>
+              {% if project.url %}
+                <a class="lp-inline-link" href="{{ project.url }}" target="_blank" rel="noopener">View repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              {% endif %}
+            </div>
+          </article>
         {% endfor %}
+      </div>
+      <p style="margin:18px 0 0;color:var(--muted-2);font-size:0.86rem;line-height:1.7;">Additional private/local research software and ongoing projects are described at a high level on request. Confidential research code, unpublished models, and proprietary datasets are not published.</p>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="lp-section" id="publications">
+    <div class="lp-card lp-section__inner">
+      <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-book-open"></i></span> Publications</h2>
+      <p style="margin:0 0 16px;color:var(--muted);line-height:1.75;">17 peer-reviewed articles indexed in Scopus and Web of Science (computational chemistry, molecular modelling, cheminformatics, and drug discovery). Selected recent records are shown below.</p>
+      <div class="lp-pub__actions" style="margin:0 0 18px;">
+        <a class="lp-inline-link" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="lp-inline-link" href="{{ site.author.orcid }}" target="_blank" rel="noopener">ORCID <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="lp-inline-link" href="{{ site.author.researchgate }}" target="_blank" rel="noopener">ResearchGate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="lp-pub-list">
+        {% assign pubs = site.publications | sort: "date" | reverse %}
+        {% for post in pubs limit:8 %}
+        <article class="lp-card lp-pub">
+          <p class="lp-pub__title">{% if post.paperurl %}<a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</p>
+          <p class="lp-pub__meta">{{ post.venue }}{% if post.date %} · {{ post.date | date: "%Y" }}{% endif %}</p>
+          {% if post.paperurl %}<div class="lp-pub__actions"><a class="lp-inline-link" href="{{ post.paperurl }}" target="_blank" rel="noopener">DOI / Paper <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>{% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="lp-section" id="experience">
+    <div class="lp-card lp-section__inner">
+      <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span> Experience</h2>
+      <div class="lp-timeline">
+        <article class="lp-card lp-timeline__item">
+          <div class="lp-timeline__head">
+            <h3>Structural Bioinformatics Research Engineer</h3>
+            <div class="lp-timeline__meta">
+              <button type="button" class="lp-timeline__logo" aria-label="View CNRS / BioCampus logo larger">
+                <img src="{{ base_path }}/images/logos/biocampus-montpellier.png" alt="BioCampus Montpellier logo" loading="lazy" />
+              </button>
+              <span class="lp-timeline__period">Nov. 2025 · Jun. 2026</span>
+            </div>
+          </div>
+          <p class="lp-timeline__org">CNRS / BioCampus Montpellier · BacFly, Montpellier, France</p>
+          <ul>
+            <li>Structural bioinformatics and molecular modelling for antibody-related research, including multichain structure prediction, docking, and molecular dynamics workflows.</li>
+            <li>Protein representation and graph-based analysis using sequence/structure-derived features (including protein language model embeddings where appropriate).</li>
+            <li>Reproducible computational workflow development in collaboration with experimental researchers; confidential constructs and unpublished data withheld.</li>
+          </ul>
+        </article>
+
+        <article class="lp-card lp-timeline__item">
+          <div class="lp-timeline__head">
+            <h3>Bioinformatics &amp; Cheminformatics Research Engineer</h3>
+            <div class="lp-timeline__meta">
+              <button type="button" class="lp-timeline__logo" aria-label="View Université d'Angers / SONAS logo larger">
+                <img src="{{ base_path }}/images/logos/sonas-angers.png" alt="SONAS logo" loading="lazy" />
+              </button>
+              <span class="lp-timeline__period">Oct. 2024 — Nov. 2025</span>
+            </div>
+          </div>
+          <p class="lp-timeline__org">Université d'Angers — SONAS (academic–industrial antifungal drug discovery collaboration)</p>
+          <ul>
+            <li>Cheminformatics and virtual screening workflows for antifungal discovery, including library preparation, QSAR/ML, docking, MD, and ADMET-based prioritization.</li>
+            <li>Python/R workflow automation and biological database integration to support reproducible analysis and decision-making.</li>
+            <li>Confidential targets, libraries, and unpublished results are not disclosed.</li>
+          </ul>
+        </article>
+
+        <article class="lp-card lp-timeline__item">
+          <div class="lp-timeline__head">
+            <h3>Research Intern — Molecular Modelling &amp; Structural Bioinformatics</h3>
+            <div class="lp-timeline__meta">
+              <button type="button" class="lp-timeline__logo" aria-label="View Université Paris Cité / BFA logo larger">
+                <img src="{{ base_path }}/images/logos/bfa-paris-cite.png" alt="BFA Paris Cit? logo" loading="lazy" />
+              </button>
+              <span class="lp-timeline__period">Mar. 2024 — Sep. 2024</span>
+            </div>
+          </div>
+          <p class="lp-timeline__org">CNRS / Université Paris Cité · Unité BFA (CNRS UMR 8251), Paris, France</p>
+          <ul>
+            <li>Protein?protein interaction modelling and peptide-oriented inhibitor design around JAK1/JAK3-related systems.</li>
+            <li>AlphaFold-Multimer modelling, molecular dynamics, interface analysis, and binding free-energy calculations.</li>
+          </ul>
+        </article>
+
+        <article class="lp-card lp-timeline__item">
+          <div class="lp-timeline__head">
+            <h3>Doctoral Researcher &amp; University Teaching (ATER)</h3>
+            <div class="lp-timeline__meta">
+              <button type="button" class="lp-timeline__logo" aria-label="View USMBA logo larger">
+                <img src="{{ base_path }}/images/logos/fsdm-usmba.png" alt="USMBA logo" loading="lazy" />
+              </button>
+              <span class="lp-timeline__period">2021 — 2025</span>
+            </div>
+          </div>
+          <p class="lp-timeline__org">Université Sidi Mohamed Ben Abdellah · Laboratory LIMAS, Fez, Morocco</p>
+          <ul>
+            <li>PhD research in computational chemistry and molecular modelling for drug discovery (QSAR, docking, MD, ADMET, DFT where applicable).</li>
+            <li>Scientific communication, publications, and university teaching/mentoring activities (128 h/year reported in CV records).</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="lp-section" id="education">
+    <div class="lp-card lp-section__inner">
+      <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span> Education</h2>
+      <div class="lp-timeline">
+        <article class="lp-card lp-timeline__item">
+          <div class="lp-timeline__head">
+            <h3>PhD, Computational Chemistry — Molecular Modelling &amp; Drug Discovery</h3>
+            <div class="lp-timeline__meta">
+              <button type="button" class="lp-timeline__logo" aria-label="View USMBA logo larger">
+                <img src="{{ base_path }}/images/logos/fsdm-usmba.png" alt="USMBA logo" loading="lazy" />
+              </button>
+              <span class="lp-timeline__period">2021 — 2025</span>
+            </div>
+          </div>
+          <p class="lp-timeline__org">Université Sidi Mohamed Ben Abdellah, Fez, Morocco (defended 26 April 2025). Focus: selective JAK1/JAK3 inhibitor discovery, molecular modelling, QSAR, docking, MD, and computational medicinal chemistry.</p>
+        </article>
+        <article class="lp-card lp-timeline__item">
+          <div class="lp-timeline__head">
+            <h3>MSc, Computational &amp; Structural Chemistry</h3>
+            <div class="lp-timeline__meta">
+              <button type="button" class="lp-timeline__logo" aria-label="View USMBA logo larger">
+                <img src="{{ base_path }}/images/logos/fsdm-usmba.png" alt="USMBA logo" loading="lazy" />
+              </button>
+              <span class="lp-timeline__period">2019 — 2021</span>
+            </div>
+          </div>
+          <p class="lp-timeline__org">Université Sidi Mohamed Ben Abdellah, Fez, Morocco.</p>
+        </article>
+        <article class="lp-card lp-timeline__item">
+          <div class="lp-timeline__head">
+            <h3>BSc, Physical Chemistry</h3>
+            <div class="lp-timeline__meta">
+              <button type="button" class="lp-timeline__logo" aria-label="View Ibn Zohr University logo larger">
+                <img src="{{ base_path }}/images/logos/fsa-agadir.png" alt="Université Ibn Zohr logo" loading="lazy" />
+              </button>
+              <span class="lp-timeline__period">2014 — 2018</span>
+            </div>
+          </div>
+          <p class="lp-timeline__org">Faculté des Sciences, Université Ibn Zohr, Agadir, Morocco.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- Skills -->
   <section class="lp-section" id="skills">
-    <div class="lp-section__inner">
-      <h2 class="lp-section__heading"><span aria-hidden="true">🛠</span> Skills</h2>
+    <div class="lp-card lp-section__inner">
+      <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-screwdriver-wrench"></i></span> Skills</h2>
       <div class="lp-grid">
         {% for group in p.skills %}
           <div class="lp-card lp-skill-card">
@@ -128,4 +237,17 @@
     </div>
   </section>
 
-</main>
+  <!-- Contact -->
+  <section class="lp-section" id="contact">
+    <div class="lp-card lp-contact">
+      <div>
+        <h2 class="lp-section__heading" style="margin-bottom:0;"><span aria-hidden="true"><i class="fa-solid fa-paper-plane"></i></span> Contact</h2>
+        <p>Open to postdoctoral, computational scientist, and research software opportunities in molecular AI, drug discovery, structural bioinformatics, and bioinformatics.</p>
+      </div>
+      <div class="lp-contact__links">
+        <a class="lp-contact__btn lp-contact__btn--primary" href="mailto:{{ site.author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+        <a class="lp-contact__btn" href="{{ site.author.linkedin }}" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+        <a class="lp-contact__btn" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      </div>
+    </div>
+  </section>

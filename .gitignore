@@ -24,3 +24,7 @@ package-lock.json
 
 # Local-only reference notes (never published/committed)
 PORTFOLIO.md
+
+# Local audit/backup files
+_local_audit/
+*.bak

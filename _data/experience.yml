@@ -1,0 +1,32 @@
+﻿# Professional experience (use accurate titles as provided; verify against CV)
+- role: "Structural Bioinformatics Research Engineer"
+  org: "CNRS / BioCampus Montpellier — BacFly"
+  location: "Montpellier, France"
+  period: "Nov. 2025 — Jun. 2026"
+  logo: "/images/logos/biocampus-montpellier.png"
+  points:
+    - "Structural bioinformatics, multispecific antibody modelling, molecular dynamics, and AI-assisted protein analysis."
+    - "Reproducible computational workflows in collaboration with experimental researchers; confidential data not disclosed."
+- role: "Bioinformatics & Cheminformatics Research Engineer"
+  org: "Université d'Angers — SONAS laboratory"
+  location: "Angers, France"
+  period: "Oct. 2024 — Nov. 2025"
+  logo: "/images/logos/sonas-angers.png"
+  points:
+    - "Cheminformatics, bioinformatics, machine learning, and large-scale antifungal drug discovery (academic–industrial collaboration)."
+    - "Confidential targets, libraries, and unpublished results withheld."
+- role: "Research Intern — Molecular Modelling & Structural Bioinformatics"
+  org: "CNRS / Université Paris Cité — BFA laboratory (CNRS UMR 8251)"
+  location: "Paris, France"
+  period: "Mar. 2024 — Sep. 2024"
+  logo: "/images/logos/bfa-paris-cite.png"
+  points:
+    - "Protein–protein interactions, structural modelling, and peptide inhibitors targeting JAK proteins."
+- role: "Doctoral Researcher & University Teaching (ATER)"
+  org: "Université Sidi Mohamed Ben Abdellah — Laboratory LIMAS"
+  location: "Fez, Morocco"
+  period: "2021 — 2025"
+  logo: "/images/logos/fsdm-usmba.png"
+  points:
+    - "PhD research in computational chemistry and molecular modelling for drug discovery."
+    - "University teaching and mentoring (hours/subjects to verify against CV)."

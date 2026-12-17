@@ -1,0 +1,37 @@
+{% include base_path %}
+      <aside class="lp-sidebar" aria-label="Profile">
+        <div class="lp-card lp-profile">
+          <div class="lp-profile__avatar">
+            <img src="{{ base_path }}/pic/photo_crop.png" alt="Portrait of Abdelmoujoud Faris" width="300" height="300" fetchpriority="high" />
+          </div>
+          <h1 class="lp-profile__name">Abdelmoujoud Faris, PhD</h1>
+          <p class="lp-profile__subtitle">Computational Chemist &amp; Bioinformatician</p>
+
+          <div class="lp-divider"></div>
+
+          <div class="lp-profile__meta">
+            <p><strong>Computational Scientist</strong>Structure-Driven Molecular AI &amp; Drug Discovery</p>
+            <p><strong>CNRS / Université de Montpellier</strong>BioCampus (BacFly) — Montpellier, France</p>
+          </div>
+
+          <div class="lp-divider"></div>
+
+          <div class="lp-profile__links" aria-label="Profile links">
+            <a class="lp-icon-link" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener" aria-label="Google Scholar">
+              <i class="ai ai-google-scholar" aria-hidden="true"></i><span>Scholar</span>
+            </a>
+            <a class="lp-icon-link" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
+            </a>
+            <a class="lp-icon-link" href="{{ site.author.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
+            </a>
+            <a class="lp-icon-link" href="{{ site.author.orcid }}" target="_blank" rel="noopener" aria-label="ORCID">
+              <i class="ai ai-orcid" aria-hidden="true"></i><span>ORCID</span>
+            </a>
+            <a class="lp-icon-link" href="mailto:{{ site.author.email }}" aria-label="Email">
+              <i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span>
+            </a>
+          </div>
+        </div>
+      </aside>

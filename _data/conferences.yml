@@ -1,0 +1,107 @@
+﻿# Conferences (documented list provided by user from PhD thesis; details require certificate/programme verification)
+# Do not assume presentation type or physical attendance without evidence.
+- id: black-sea-2024
+  event: "4th International Black Sea Modern Scientific Research Congress"
+  website: "https://www.blackseacountries.org/congres"
+  location: "To verify"
+  date: "To verify"
+  organizer: "International Black Sea Modern Scientific Research Congress"
+  participation_type: "Documented scientific communication (type to verify)"
+  evidence_note: "Listed in PhD thesis; certificate/programme/abstract/poster/photo to verify."
+  works:
+    - title: "Discovery of Novel Phenylpyrimidine Derivatives as Selective JAK3 Antagonists Using Pharmacophore, 3D-QSAR, ADME-Toxicity, Covalent Docking, Molecular Dynamics, GMX_MMPBSA and Retrosynthesis Analysis."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+    - title: "Evaluation of Flavonoids as Potential Inhibitors of the SARS-CoV-2 Main Protease and Spike via Computer-Aided Drug Design."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+    - title: "Integrating 2D-QSAR, Pharmacophore, ADMET, Covalent Docking, MD Simulation, and Free Binding Energy for Prediction of Novel JAK3/STAT Inhibitors through Pyrimidine-4,6-Diamine."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+
+- id: bilsel-world-science
+  event: "BİLSEL International World Science and Research Congress"
+  website: ""
+  location: "To verify"
+  date: "To verify"
+  organizer: "BİLSEL International"
+  participation_type: "Documented scientific communication (type to verify)"
+  evidence_note: "Listed in PhD thesis; certificate/programme/abstract/poster/photo to verify."
+  works:
+    - title: "Integrating QSAR, Pharmacophore, ADMET, Covalent Docking, MD Simulation, and Free Binding Energy for Prediction of Novel JAK3/STAT Inhibitors through Pyrimidine-4,6-Diamine."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+
+- id: bilsel-ahlat
+  event: "BİLSEL International Ahlat Scientific Researches Congress"
+  website: ""
+  location: "To verify"
+  date: "To verify"
+  organizer: "BİLSEL International"
+  participation_type: "Documented scientific communication (type to verify)"
+  evidence_note: "Listed in PhD thesis; certificate/programme/abstract/poster/photo to verify."
+  works:
+    - title: "In silico Discovery of Potent and Selective Janus Kinase 3 (JAK3) Inhibitors through 3D-QSAR, Covalent Docking, ADMET Analysis, Molecular Dynamics Simulations, and Binding Free Energy of Pyrazolopyrimidine Derivatives."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+    - title: "In silico Screening of a Series of 1,6-Disubstituted 1H-pyrazolo[3,4-d]pyrimidines as Potential Selective Inhibitors of the Janus Kinase."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+
+- id: bilsel-truva
+  event: "BİLSEL International Truva Scientific Researches and Innovation Congress"
+  website: ""
+  location: "To verify"
+  date: "To verify"
+  organizer: "BİLSEL International"
+  participation_type: "Documented scientific communication (type to verify)"
+  evidence_note: "Listed in PhD thesis; certificate/programme/abstract/poster/photo to verify."
+  works:
+    - title: "Computer-Aided Drug Design of Novel Derivatives of 2-Amino-7,9-dihydro-8H-purin-8-one as Potent Pan-Janus JAK3 Inhibitors."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+    - title: "High-Throughput Virtual Screening of Phenylpyrimidine Derivatives as Selective JAK3 Antagonists Using Computational Methods."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+    - title: "In Silico Computational Drug Discovery: A Monte Carlo Approach for Developing a Novel JAK3 Inhibitor."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+
+- id: gerontology-2024
+  event: "2nd International Congress of Gerontology"
+  website: ""
+  location: "To verify"
+  date: "To verify"
+  organizer: "International Congress of Gerontology"
+  participation_type: "Documented scientific communication (type to verify)"
+  evidence_note: "Listed in PhD thesis; certificate/programme/abstract/poster/photo to verify."
+  works:
+    - title: "Discovery of Novel Phenylpyrimidine Derivatives as Selective JAK3 Antagonists Using Pharmacophore, 3D-QSAR, ADME-Toxicity, Covalent Docking, Molecular Dynamics, GMX_MMPBSA and Retrosynthesis Analysis."
+      authors: "To verify from certificate/abstract"
+      type: "To verify (oral/poster/co-authored)"
+
+- id: sdv-ufr
+  event: "Journée scientifique de l'UFR Sciences du Vivant (SDV)"
+  website: ""
+  location: "To verify"
+  date: "To verify"
+  organizer: "UFR Sciences du Vivant (SDV)"
+  participation_type: "Documented scientific communication (type to verify)"
+  evidence_note: "Listed in PhD thesis; programme/certificate/photo to verify."
+  works:
+    - title: "Les kinases dans le développement de la polyarthrite rhumatoïde."
+      authors: "To verify"
+      type: "To verify (oral/poster)"
+
+- id: ammib-2024
+  event: "AMMIB-2024 Workshop"
+  website: "https://ammib-2024.sciencesconf.org/"
+  location: "To verify"
+  date: "2024 (exact date to verify)"
+  organizer: "AMMIB-2024"
+  participation_type: "Documented scientific communication (type to verify)"
+  evidence_note: "Listed in PhD thesis; website/programme/certificate/photo to verify."
+  works:
+    - title: "Revealing Innovative JAK1 and JAK3 Inhibitors."
+      authors: "To verify"
+      type: "To verify (oral/poster/co-authored)"

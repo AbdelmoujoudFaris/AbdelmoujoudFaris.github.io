@@ -11,7 +11,7 @@ title_separator: "-"
 name: &name "Abdelmoujoud Faris"
 description: &description >
   PhD in Physical Chemistry (Molecular Modeling & Cheminformatics).
-  Research Engineer in Bioinformatics at CNRS / Université de Montpellier – BIOCAMPUS.
+  Research Engineer in Bioinformatics at CNRS / Université de Montpellier — BIOCAMPUS.
   Specialised in QSAR/CADD, structural bioinformatics, molecular dynamics, and AI-driven drug discovery.
 url: "https://AbdelmoujoudFaris.github.io"
 baseurl: ""
@@ -20,16 +20,16 @@ repository: "AbdelmoujoudFaris/AbdelmoujoudFaris.github.io"
 # --------------- Site Author (left-hand sidebar) -----------
 author:
   # ---- Biographic information ----------------------------
-  avatar: "profile.jpg"    # place your photo as /images/profile.jpg
+  avatar: "profile.png"    # actual file in /images/profile.png
   name: "Abdelmoujoud Faris"
   pronouns: "he/him"
   bio: >
     PhD · Computational Chemist & Bioinformatician.
-    Research Engineer in Bioinformatics at CNRS / Université de Montpellier – BIOCAMPUS.
+    Research Engineer in Bioinformatics at CNRS / Université de Montpellier — BIOCAMPUS.
     Working at the intersection of molecular modelling, cheminformatics, and AI for drug discovery.
     17 peer-reviewed articles indexed in Scopus & Web of Science.
   location: "Montpellier, France"
-  employer: "CNRS / Université de Montpellier – BIOCAMPUS"
+  employer: "CNRS / Université de Montpellier — BIOCAMPUS"
   uri: "https://AbdelmoujoudFaris.github.io"
   email: "abdelmoujoud.faris@usmba.ac.ma"
 
@@ -276,7 +276,7 @@ defaults:
       layout: single
       author_profile: true
       share: true
-      comments: true  # was "comment: true" – fixed
+      comments: true  # was "comment: true" — fixed
   # _talks
   - scope:
       path: ""
@@ -359,23 +359,23 @@ compress_html:
 #
 #    POSITIONS
 #      Oct 2025–present  Research Engineer in Bioinformatics
-#        CNRS / Université de Montpellier – BIOCAMPUS
+#        CNRS / Université de Montpellier — BIOCAMPUS
 #        → Structural modelling of mono- and bispecific
 #          antibodies; AlphaFold2/3 pipelines; HPC (Slurm)
 #      2024–2025  Cheminformatics & Mol. Modelling Scientist
-#        Université d'Angers – Lab. SONAS
+#        Université d'Angers — Lab. SONAS
 #        → Virtual screening (COCONUT, ZINC >10M entries);
 #          Python workflow automation; QSAR/SAR 2D/3D;
 #          GNN/DNN/RF/XGBoost; GROMACS/DESMOND MD;
 #          MM/PBSA free energy; 5+ publications
 #      2024  Computational Bioinformatics Researcher
-#        CNRS / Université Paris Cité – Unité BFA
+#        CNRS / Université Paris Cité — Unité BFA
 #        → IDP prediction & modelling; protein–protein
 #          docking (HADDOCK); inhibitory peptide design;
 #          AlphaFold2; reproducible Python/Docker/Snakemake
 #          workflows; HPC
 #      2021–2025  PhD Researcher & ATER
-#        USMBA – Lab. LIMAS, Fès, Morocco
+#        USMBA — Lab. LIMAS, Fès, Morocco
 #        → QSAR/SAR, covalent docking, pharmacophore,
 #          generative AI (GNN, diffusion, VAE);
 #          GROMACS/AMBER MD; MM/PBSA/GBSA; DFT/MEP (Gaussian);
@@ -409,7 +409,7 @@ compress_html:
 #
 #    REFERENCES
 #      Pr. Gautier Moroy — gautier.moroy@u-paris.fr
-#        CNRS / Université Paris Cité – Unité BFA
+#        CNRS / Université Paris Cité — Unité BFA
 #      Pr. Guillaume Viault — guillaume.viault@univ-angers.fr
 #        Université d'Angers
 #      Pr. Ivana Cacciatore — ivana.cacciatore@unich.it

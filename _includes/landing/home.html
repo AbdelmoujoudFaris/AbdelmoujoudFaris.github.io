@@ -1,0 +1,117 @@
+{% include base_path %}
+<section class="lp-hero-card lp-card" id="home" aria-label="Introduction">
+  <div class="lp-hero-card__content">
+    <p class="lp-pill">COMPUTATIONAL CHEMISTRY &times; MOLECULAR AI</p>
+    <h2 class="lp-hero__title">From Molecular Modelling to Intelligent Biological Discovery</h2>
+    <p class="lp-hero__lead">Computational scientist (PhD) working across molecular modelling, structural bioinformatics, cheminformatics, and AI-driven drug discovery. I build reproducible workflows that connect molecular structures, biological data, and simulation-based validation.</p>
+    <div class="lp-hero__actions">
+      <a class="lp-contact__btn lp-contact__btn--primary" href="{{ '/about/' | relative_url }}">About me</a>
+      <a class="lp-contact__btn" href="{{ '/projects/' | relative_url }}">View projects</a>
+    </div>
+  </div>
+  <div class="lp-hero-card__visual">
+    <div class="lp-visual-frame lp-visual-frame--3d">
+      <div id="lp-mol-viewer" class="lp-mol-viewer" role="img" aria-label="Interactive 3D protein structure viewer showing public JAK3 structure PDB 3LXK"></div>
+      <div class="lp-mol-caption">
+        <span>Interactive public structure: JAK3 (PDB: 3LXK)</span>
+        <a href="https://www.rcsb.org/structure/3LXK" target="_blank" rel="noopener">RCSB PDB</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lp-info-row">
+  <section class="lp-card lp-info-card" aria-labelledby="focus-heading">
+    <h2 class="lp-eyebrow" id="focus-heading">Research Interests</h2>
+    <ul class="lp-checklist">
+      <li><span class="lp-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span>Computational drug discovery &amp; cheminformatics</span></li>
+      <li><span class="lp-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span>Structural bioinformatics &amp; protein modelling</span></li>
+      <li><span class="lp-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span>Molecular dynamics &amp; free-energy analysis</span></li>
+      <li><span class="lp-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span><span>AI/ML for molecular and biological data</span></li>
+    </ul>
+    <p style="margin:16px 0 0;"><a class="lp-inline-link" href="{{ '/research/' | relative_url }}">Explore research <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+  </section>
+
+  <section class="lp-card lp-info-card" aria-labelledby="snapshot-heading">
+    <h2 class="lp-eyebrow" id="snapshot-heading">At a Glance</h2>
+    <div class="lp-glance-grid">
+      <a class="lp-glance-card" href="{{ '/publications/' | relative_url }}" aria-label="View publications">
+        <img class="lp-glance-card__icon" src="{{ '/assets/images/icons/icon-publications.png' | relative_url }}" alt="" width="64" height="64" loading="lazy" />
+        <strong class="lp-glance-card__num">17</strong>
+        <span class="lp-glance-card__label">Peer-reviewed publications</span>
+      </a>
+      <a class="lp-glance-card" href="{{ '/experience/' | relative_url }}" aria-label="View research institutions and experience">
+        <img class="lp-glance-card__icon" src="{{ '/assets/images/icons/icon-institutions.png' | relative_url }}" alt="" width="64" height="64" loading="lazy" />
+        <strong class="lp-glance-card__num">4+</strong>
+        <span class="lp-glance-card__label">Research institutions</span>
+      </a>
+      <a class="lp-glance-card" href="{{ '/research/' | relative_url }}" aria-label="View research domains">
+        <img class="lp-glance-card__icon" src="{{ '/assets/images/icons/icon-research-domains.png' | relative_url }}" alt="" width="64" height="64" loading="lazy" />
+        <strong class="lp-glance-card__num">6</strong>
+        <span class="lp-glance-card__label">Core research domains</span>
+      </a>
+      <a class="lp-glance-card" href="{{ '/projects/' | relative_url }}" aria-label="View scientific software and projects">
+        <img class="lp-glance-card__icon" src="{{ '/assets/images/icons/icon-scientific-software.png' | relative_url }}" alt="" width="64" height="64" loading="lazy" />
+        <strong class="lp-glance-card__num">Open</strong>
+        <span class="lp-glance-card__label">Scientific software</span>
+      </a>
+    </div>
+  </section>
+</div>
+
+<div class="lp-card lp-news" aria-label="Latest update">
+  <strong>Latest:</strong>
+  <span>17 peer-reviewed publications (Scopus/Web of Science) across computational chemistry, molecular modelling, and drug discovery.</span>
+  <span class="lp-badge-new">2026</span>
+</div>
+
+<section class="lp-section" aria-labelledby="selected-projects">
+  <div class="lp-card lp-section__inner">
+    <div class="lp-section-head">
+      <h2 class="lp-section__heading" id="selected-projects"><span aria-hidden="true"><i class="fa-solid fa-code"></i></span> Selected Projects</h2>
+      <a class="lp-inline-link" href="{{ '/projects/' | relative_url }}">View all projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="lp-grid">
+      {% for project in site.data.projects limit:4 %}
+      <article class="lp-card lp-project-card">
+        {% if project.image and project.image != "" %}
+        {% if project.internal %}<a class="lp-project-cover" href="{{ project.url | relative_url }}" aria-label="Open {{ project.name }}"><img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | default: project.name }}" loading="lazy" width="1600" height="900" /></a>{% else %}<a class="lp-project-cover" href="{{ project.url }}" target="_blank" rel="noopener" aria-label="Open {{ project.name }}"><img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | default: project.name }}" loading="lazy" width="1600" height="900" /></a>{% endif %}
+        {% endif %}
+        <div class="lp-project-card__body">
+          <h3>{% if project.internal %}<a href="{{ project.url | relative_url }}" style="color:inherit;">{{ project.name }}</a>{% else %}<a href="{{ project.url }}" target="_blank" rel="noopener" style="color:inherit;">{{ project.name }}</a>{% endif %}</h3>
+          <p>{{ project.description }}</p>
+          <div class="lp-tag-row">{% for tag in project.tags %}<span class="lp-tag lp-tag--sm">{{ tag }}</span>{% endfor %}</div>
+          <div class="lp-project-meta"><span class="lp-status">{% if project.internal %}Project page{% else %}Open Source{% endif %}</span>{% if project.internal %}<a class="lp-inline-link" href="{{ project.url | relative_url }}">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>{% else %}<a class="lp-inline-link" href="{{ project.url }}" target="_blank" rel="noopener">Repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{% endif %}</div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="lp-section" aria-labelledby="selected-publications">
+  <div class="lp-card lp-section__inner">
+    <div class="lp-section-head">
+      <h2 class="lp-section__heading" id="selected-publications"><span aria-hidden="true"><i class="fa-solid fa-book-open"></i></span> Selected Publications</h2>
+      <a class="lp-inline-link" href="{{ '/publications/' | relative_url }}">View all publications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="lp-pub-list">
+      {% assign pubs = site.publications | sort: "date" | reverse %}
+      {% for post in pubs limit:3 %}
+      <article class="lp-card lp-pub">
+        <p class="lp-pub__title">{% if post.paperurl %}<a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</p>
+        <p class="lp-pub__meta">{{ post.venue }}{% if post.date %} · {{ post.date | date: "%Y" }}{% endif %}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="lp-section" aria-label="Quick navigation">
+  <div class="lp-quick-grid">
+    <a class="lp-card lp-quick-card" href="{{ '/about/' | relative_url }}"><span class="lp-quick-card__icon"><i class="fa-solid fa-user"></i></span><h3>About</h3><p>Background, scientific profile, and career trajectory.</p><span class="lp-inline-link">Open page <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+    <a class="lp-card lp-quick-card" href="{{ '/research/' | relative_url }}"><span class="lp-quick-card__icon"><i class="fa-solid fa-microscope"></i></span><h3>Research</h3><p>Research domains, methods, and scientific focus areas.</p><span class="lp-inline-link">Open page <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+    <a class="lp-card lp-quick-card" href="{{ '/experience/' | relative_url }}"><span class="lp-quick-card__icon"><i class="fa-solid fa-briefcase"></i></span><h3>Experience</h3><p>Roles across CNRS, universities, and research labs.</p><span class="lp-inline-link">Open page <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+    <a class="lp-card lp-quick-card" href="{{ '/contact/' | relative_url }}"><span class="lp-quick-card__icon"><i class="fa-solid fa-paper-plane"></i></span><h3>Contact</h3><p>Professional contact and collaboration channels.</p><span class="lp-inline-link">Open page <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a>
+  </div>
+</section>

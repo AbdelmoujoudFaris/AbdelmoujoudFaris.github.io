@@ -1,36 +1,40 @@
 ---
-layout: archive
+layout: landing
 title: "Publications"
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
+<section class="lp-card lp-section__inner">
+  <p class="lp-breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / Publications</p>
+  <h1 class="lp-page-title">Publications</h1>
+  <p class="lp-page-lead">Peer-reviewed publications in computational chemistry, cheminformatics, molecular modelling, and AI-assisted drug discovery. Records are cross-checked against ORCID and Google Scholar.</p>
+  <div class="lp-pub__actions" style="margin-top:16px;">
+    <a class="lp-inline-link" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener">Google Scholar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    <a class="lp-inline-link" href="{{ site.author.orcid }}" target="_blank" rel="noopener">ORCID <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    <a class="lp-inline-link" href="{{ site.author.researchgate }}" target="_blank" rel="noopener">ResearchGate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+  </div>
+</section>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<section class="lp-section">
+  <div class="lp-card lp-section__inner">
+    <div class="lp-pub-filters" aria-label="Publication filters">
+      <button class="lp-filter-btn is-active" data-pub-filter="all" type="button">All</button>
+      <button class="lp-filter-btn" data-pub-filter="2026" type="button">2026</button>
+      <button class="lp-filter-btn" data-pub-filter="2025" type="button">2025</button>
+      <button class="lp-filter-btn" data-pub-filter="2024" type="button">2024</button>
+      <button class="lp-filter-btn" data-pub-filter="2023" type="button">2023</button>
+    </div>
+    <div class="lp-pub-list" id="pub-list">
+      {% assign pubs = site.publications | sort: "date" | reverse %}
+      {% for post in pubs %}
+      <article class="lp-card lp-pub" data-year="{{ post.date | date: '%Y' }}">
+        <p class="lp-pub__title">{% if post.paperurl %}<a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</p>
+        <p class="lp-pub__meta">{{ post.venue }}{% if post.date %} · {{ post.date | date: "%Y" }}{% endif %}</p>
+        <p class="lp-pub__meta" style="margin-top:8px;">{{ post.citation }}</p>
+        {% if post.paperurl %}<div class="lp-pub__actions"><a class="lp-inline-link" href="{{ post.paperurl }}" target="_blank" rel="noopener">DOI / Publisher <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
