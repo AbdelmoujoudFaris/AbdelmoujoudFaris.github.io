@@ -15,14 +15,14 @@
         <li><a href="{{ '/publications/' | relative_url }}" class="lp-nav__link{% if page.url == '/publications/' or page.url contains '/publication/' %} is-active{% endif %}">Publications</a></li>
         <li><a href="{{ '/projects/' | relative_url }}" class="lp-nav__link{% if page.url == '/projects/' or page.url contains '/projects/' %} is-active{% endif %}">Projects</a></li>
         <li class="lp-nav__dropdown{% if page.url == '/conferences/' or page.url == '/outreach/' or page.url == '/teaching/' or page.url == '/awards/' or page.url == '/gallery/' or page.url == '/skills/' %} is-active{% endif %}">
-          <button type="button" class="lp-nav__link lp-nav__dropdown-toggle" id="nav-activities-toggle" aria-expanded="false" aria-haspopup="true"><span class="lp-nav__dropdown-label">Activities</span><i class="fa-solid fa-chevron-down lp-nav__caret" aria-hidden="true"></i></button>
-          <ul class="lp-nav__submenu" aria-label="Activities">
-            <li><a href="{{ '/conferences/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/conferences/' %} is-active{% endif %}">Conferences &amp; Communications</a></li>
-            <li><a href="{{ '/outreach/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/outreach/' %} is-active{% endif %}">Scientific Outreach</a></li>
-            <li><a href="{{ '/teaching/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/teaching/' %} is-active{% endif %}">Teaching &amp; Training</a></li>
-            <li><a href="{{ '/awards/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/awards/' %} is-active{% endif %}">Awards &amp; Achievements</a></li>
-            <li><a href="{{ '/gallery/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/gallery/' %} is-active{% endif %}">Gallery</a></li>
-            <li><a href="{{ '/skills/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/skills/' %} is-active{% endif %}">Skills</a></li>
+          <button type="button" class="lp-nav__link lp-nav__dropdown-toggle" id="nav-activities-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="nav-activities-menu"><span class="lp-nav__dropdown-label">Activities</span><i class="fa-solid fa-chevron-down lp-nav__caret" aria-hidden="true"></i></button>
+          <ul class="lp-nav__submenu" id="nav-activities-menu" aria-label="Activities">
+            <li><a href="{{ '/conferences/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/conferences/' %} is-active{% endif %}" role="menuitem">Conferences &amp; Communications</a></li>
+            <li><a href="{{ '/outreach/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/outreach/' %} is-active{% endif %}" role="menuitem">Scientific Outreach</a></li>
+            <li><a href="{{ '/teaching/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/teaching/' %} is-active{% endif %}" role="menuitem">Teaching &amp; Training</a></li>
+            <li><a href="{{ '/awards/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/awards/' %} is-active{% endif %}" role="menuitem">Awards &amp; Achievements</a></li>
+            <li><a href="{{ '/gallery/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/gallery/' %} is-active{% endif %}" role="menuitem">Gallery</a></li>
+            <li><a href="{{ '/skills/' | relative_url }}" class="lp-nav__sublink{% if page.url == '/skills/' %} is-active{% endif %}" role="menuitem">Skills</a></li>
           </ul>
         </li>
         <li><a href="{{ '/experience/' | relative_url }}" class="lp-nav__link{% if page.url == '/experience/' %} is-active{% endif %}">Experience</a></li>

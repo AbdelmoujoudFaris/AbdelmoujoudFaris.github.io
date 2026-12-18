@@ -38,25 +38,115 @@
   }
 
   if (dropdown && dropdownToggle) {
+    const menu = dropdown.querySelector(".lp-nav__submenu");
+    const links = Array.from(dropdown.querySelectorAll(".lp-nav__submenu a"));
+    let closeTimer = null;
+    let suppressFocusOpen = false;
+
+    const isMobile = () => window.innerWidth <= 1180;
+    const clearCloseTimer = () => {
+      if (closeTimer) {
+        window.clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+    };
+    const openDropdown = () => {
+      clearCloseTimer();
+      dropdown.classList.add("is-open");
+      dropdownToggle.setAttribute("aria-expanded", "true");
+    };
+    const closeDropdown = (immediate) => {
+      clearCloseTimer();
+      const doClose = () => {
+        dropdown.classList.remove("is-open");
+        dropdownToggle.setAttribute("aria-expanded", "false");
+      };
+      if (immediate) doClose();
+      else closeTimer = window.setTimeout(doClose, 180);
+    };
+
     dropdownToggle.addEventListener("click", (e) => {
-      const mobile = window.innerWidth <= 1180;
-      if (mobile) {
+      if (isMobile()) {
         e.preventDefault();
-        const isOpen = dropdown.classList.toggle("is-open");
-        dropdownToggle.setAttribute("aria-expanded", String(isOpen));
+        if (dropdown.classList.contains("is-open")) closeDropdown(true);
+        else openDropdown();
+        return;
+      }
+      e.preventDefault();
+      if (dropdown.classList.contains("is-open")) closeDropdown(true);
+      else openDropdown();
+    });
+
+    dropdown.addEventListener("pointerenter", (e) => {
+      if (isMobile() || (e.pointerType && e.pointerType !== "mouse")) return;
+      openDropdown();
+    });
+    dropdown.addEventListener("pointerleave", (e) => {
+      if (isMobile() || (e.pointerType && e.pointerType !== "mouse")) return;
+      closeDropdown(false);
+    });
+    dropdown.addEventListener("focusin", () => {
+      if (isMobile() || suppressFocusOpen) return;
+      openDropdown();
+    });
+    dropdown.addEventListener("focusout", () => {
+      if (isMobile()) return;
+      window.setTimeout(() => {
+        if (!dropdown.contains(document.activeElement)) closeDropdown(true);
+      }, 0);
+    });
+
+    const closeFromKeyboard = (e) => {
+      e.preventDefault();
+      suppressFocusOpen = true;
+      closeDropdown(true);
+      dropdownToggle.focus();
+      window.setTimeout(() => { suppressFocusOpen = false; }, 0);
+    };
+
+    dropdownToggle.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        openDropdown();
+        if (links[0]) links[0].focus();
+      } else if (e.key === "Escape") {
+        closeFromKeyboard(e);
+      } else if (e.key === " " || e.key === "Enter") {
+        if (isMobile()) return;
+        e.preventDefault();
+        if (dropdown.classList.contains("is-open")) closeDropdown(true);
+        else openDropdown();
       }
     });
-    document.addEventListener("click", (e) => {
-      if (window.innerWidth > 1180 && !dropdown.contains(e.target)) {
-        dropdown.classList.remove("is-open");
-        dropdownToggle.setAttribute("aria-expanded", "false");
-      }
-    });
-    dropdown.querySelectorAll(".lp-nav__submenu a").forEach((link) => {
-      link.addEventListener("click", () => {
-        dropdown.classList.remove("is-open");
-        dropdownToggle.setAttribute("aria-expanded", "false");
+    if (menu) {
+      menu.addEventListener("keydown", (e) => {
+        const current = links.indexOf(document.activeElement);
+        if (e.key === "Escape") {
+          closeFromKeyboard(e);
+        } else if (e.key === "ArrowDown") {
+          e.preventDefault();
+          const next = current < links.length - 1 ? links[current + 1] : links[0];
+          if (next) next.focus();
+        } else if (e.key === "ArrowUp") {
+          e.preventDefault();
+          if (current <= 0) { dropdownToggle.focus(); }
+          else links[current - 1].focus();
+        } else if (e.key === "Tab" && !e.shiftKey && current === links.length - 1) {
+          closeDropdown(true);
+        } else if (e.key === "Tab" && e.shiftKey && current === 0) {
+          closeDropdown(true);
+        }
       });
+    }
+
+    document.addEventListener("click", (e) => {
+      if (!dropdown.contains(e.target)) closeDropdown(true);
+    });
+    dropdown.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeFromKeyboard(e);
+    });
+    links.forEach((link) => {
+      link.addEventListener("click", () => closeDropdown(true));
     });
   }
 
