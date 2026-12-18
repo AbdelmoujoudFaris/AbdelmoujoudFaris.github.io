@@ -1,10 +1,35 @@
-<link rel="stylesheet" href="{{ base_path }}/assets/css/audio-player.css">
-
-<div id="bg-audio-player" class="bg-audio-player" data-base-path="{{ base_path }}">
-  <button id="bg-audio-toggle" class="bg-audio-toggle" type="button" aria-pressed="false" aria-label="Play background audio">
-    <svg class="bg-audio-icon bg-audio-icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-    <svg class="bg-audio-icon bg-audio-icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+<div id="af-music-player" class="af-music-player is-collapsed" data-base-path="{{ site.baseurl | default: '' }}" data-volume-state="high">
+  <button id="af-music-launcher" class="af-music-player__launcher" type="button" aria-label="Background music" aria-controls="af-music-panel" aria-expanded="false" title="Background music">
+    <svg class="af-music-player__icon af-music-player__icon--music" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <svg class="af-music-player__caret" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg>
   </button>
-</div>
 
-<script src="{{ base_path }}/assets/js/audio-player.js" defer></script>
+  <section id="af-music-panel" class="af-music-player__panel" aria-label="Background music player" hidden>
+    <div class="af-music-player__header">
+      <svg class="af-music-player__icon af-music-player__icon--music" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <div class="af-music-player__text">
+        <strong class="af-music-player__title">Background music</strong>
+        <span class="af-music-player__subtitle">Optional listening</span>
+      </div>
+      <button id="af-music-collapse" class="af-music-player__toggle" type="button" aria-label="Collapse music player" aria-controls="af-music-panel" aria-expanded="true" title="Collapse player">
+        <svg class="af-music-player__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="af-music-player__controls">
+      <button id="af-music-play" class="af-music-player__play" type="button" aria-pressed="false" aria-label="Play background music" title="Play">
+        <svg class="af-music-player__icon af-music-player__play-icon af-music-player__play-icon--play" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3 20 12 6 21V3Z"/></svg>
+        <svg class="af-music-player__icon af-music-player__play-icon af-music-player__play-icon--pause" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14"/></svg>
+      </button>
+
+      <button id="af-music-mute" class="af-music-player__mute" type="button" aria-pressed="false" aria-label="Mute background music" title="Mute">
+        <svg class="af-music-player__icon af-music-player__volume-icon af-music-player__volume-icon--high" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        <svg class="af-music-player__icon af-music-player__volume-icon af-music-player__volume-icon--low" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        <svg class="af-music-player__icon af-music-player__volume-icon af-music-player__volume-icon--muted" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+      </button>
+
+      <input id="af-music-volume" class="af-music-player__volume" type="range" min="0" max="100" step="1" value="30" aria-label="Background music volume">
+      <output id="af-music-volume-value" class="af-music-player__volume-value" for="af-music-volume">30%</output>
+    </div>
+  </section>
+</div>

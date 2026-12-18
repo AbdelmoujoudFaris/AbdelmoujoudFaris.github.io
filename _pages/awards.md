@@ -8,7 +8,7 @@ author_profile: false
 <section class="lp-card lp-section__inner">
   <p class="lp-breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / Awards &amp; Achievements</p>
   <h1 class="lp-page-title">Awards &amp; Achievements</h1>
-  <p class="lp-page-lead">Verified academic distinctions and achievements. Unverified items are not presented as awarded.</p>
+  <p class="lp-page-lead">Academic distinctions and doctoral honours.</p>
 </section>
 <section class="lp-section">
   <div class="lp-card lp-section__inner">
@@ -20,7 +20,7 @@ author_profile: false
           <div class="lp-timeline__meta"><span class="lp-timeline__period">{{ item.date }}</span></div>
         </div>
         <p class="lp-timeline__org">{{ item.organization }}</p>
-        <p style="margin:0;color:var(--muted);line-height:1.75;">{{ item.details }}{% unless item.verified %} <em>(Pending verification.)</em>{% endunless %}</p>
+        <p style="margin:0;color:var(--muted);line-height:1.75;">{{ item.details }}</p>
       </article>
       {% endfor %}
     </div>

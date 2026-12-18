@@ -59,7 +59,7 @@
         var c = document.createElement("i");
         c.className = "l" + x.level;
         var dt = new Date(x.date + "T00:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric" });
-        c.title = (x.count · x.count : "No") + " contribution" + (x.count === 1 · "" : "s") + " on " + dt + ".";
+        c.title = (x.count ? x.count : "No") + " contribution" + (x.count === 1 ? "" : "s") + " on " + dt + ".";
         cells.appendChild(c);
       });
       graph.appendChild(document.createElement("span"));

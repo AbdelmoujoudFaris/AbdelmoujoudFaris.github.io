@@ -97,26 +97,34 @@ research_note: >
   Google Scholar.
 
 experience:
-  - role: "ML Scientist — Structure-Driven Molecular AI & Drug Design"
-    org: "CNRS / Université de Montpellier — BIOCAMPUS (BacFly)"
-    period: "Oct. 2025 — Present"
+  - role: "Structural Bioinformatics Research Engineer"
+    org: "CNRS / BioCampus Montpellier — BacFly"
+    period: "Nov. 2025 — Jun. 2026"
     logo: "/images/logos/biocampus-montpellier.png"
-  - role: "Computational Chemist — QSAR, Docking & ML-Validated Lead Discovery"
-    org: "Université d'Angers — SONAS · Industry partner: Green Impulse"
-    period: "2024 — 2025 (13 months)"
+  - role: "Bioinformatics & Cheminformatics Research Engineer"
+    org: "Université d'Angers — SONAS laboratory"
+    period: "Oct. 2024 — Nov. 2025"
     logo: "/images/logos/sonas-angers.png"
-  - role: "Computational Biologist — Protein–Ligand Design & Free Energy"
-    org: "CNRS / Université Paris Cité — Unité BFA (CNRS UMR 8251)"
-    period: "2024 (6 months)"
+  - role: "Research Intern — Molecular Modelling & Structural Bioinformatics"
+    org: "CNRS / Université Paris Cité — BFA laboratory (CNRS UMR 8251)"
+    period: "Mar. 2024 — Sep. 2024"
     logo: "/images/logos/bfa-paris-cite.png"
-  - role: "PhD Researcher — ML for Drug Discovery"
-    org: "Université Sidi Mohamed Ben Abdellah — Lab. LIMAS, Morocco"
+  - role: "Doctoral Researcher & University Teaching (ATER)"
+    org: "Université Sidi Mohamed Ben Abdellah — Laboratory LIMAS"
     period: "2021 — 2025"
     logo: "/images/logos/fsdm-usmba.png"
     points:
-      - "QSAR 2D/3D, GNN, GOLD/Vina docking, MD (GROMACS/AMBER), MM-GBSA"
-      - "17 publications (10+ first author)"
-      - "HPC/Slurm independent; 128h/year teaching"
+      - "PhD research in computational chemistry and molecular modelling for drug discovery."
+      - "University teaching and mentoring across chemistry and computational chemistry subjects."
+  - role: "Physics and Chemistry Teacher"
+    org: "Private School — Morocco"
+    period: "2018–2019"
+    icon: "graduation-cap"
+    points:
+      - "Taught physics and chemistry in a private educational institution."
+      - "Prepared lesson plans, teaching materials, and scientific exercises."
+      - "Assessed students’ knowledge and academic progress."
+      - "Developed communication, teaching, and scientific explanation skills."
 
 education:
   - degree: "Ph.D., Computational Chemistry — ML & Structure-Based Drug Design"
@@ -132,7 +140,7 @@ education:
     period: "2014–2018"
     logo: "/images/logos/fsa-agadir.png"
 
-# ---- Curated public projects (verified public / declared) ----
+# ---- Curated public projects ----
 projects:
   - name: "PocketDiffuGEN"
     featured: true

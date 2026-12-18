@@ -1,5 +1,4 @@
-﻿# Professional experience (use accurate titles as provided; verify against CV)
-- role: "Structural Bioinformatics Research Engineer"
+﻿- role: "Structural Bioinformatics Research Engineer"
   org: "CNRS / BioCampus Montpellier — BacFly"
   location: "Montpellier, France"
   period: "Nov. 2025 — Jun. 2026"
@@ -29,4 +28,13 @@
   logo: "/images/logos/fsdm-usmba.png"
   points:
     - "PhD research in computational chemistry and molecular modelling for drug discovery."
-    - "University teaching and mentoring (hours/subjects to verify against CV)."
+    - "University teaching and mentoring across chemistry and computational chemistry subjects."
+- role: "Physics and Chemistry Teacher"
+  org: "Private School — Morocco"
+  period: "2018–2019"
+  icon: "graduation-cap"
+  points:
+    - "Taught physics and chemistry in a private educational institution."
+    - "Prepared lesson plans, teaching materials, and scientific exercises."
+    - "Assessed students’ knowledge and academic progress."
+    - "Developed communication, teaching, and scientific explanation skills."

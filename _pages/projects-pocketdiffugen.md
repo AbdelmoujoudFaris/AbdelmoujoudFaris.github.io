@@ -62,7 +62,7 @@ author_profile: false
         <p style="margin:0;"><span class="lp-tag">Experimental</span> RL-based optimization and some downstream prioritization loops (module-level maturity may vary).</p>
         <p style="margin:0;"><span class="lp-tag">Planned / ongoing</span> Additional validation, packaging, documentation hardening, and public release materials.</p>
       </div>
-      <div class="lp-empty-note" style="margin-top:16px;"><strong>Confidentiality / scientific integrity.</strong> This page intentionally avoids unpublished results, private repository links, private datasets, and fabricated performance metrics. Public code/documentation links will be added only when verified.</div>
+      <div class="lp-empty-note" style="margin-top:16px;"><strong>Scope.</strong> This page describes research direction and public-facing workflow components only; no unpublished results, private datasets, or performance metrics are presented.</div>
     </article>
   </div>
 </section>

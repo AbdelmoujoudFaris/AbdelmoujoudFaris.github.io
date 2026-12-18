@@ -10,18 +10,7 @@ author_profile: false
   <div class="lp-section-head">
     <div>
       <h1 class="lp-page-title">Curriculum Vitae</h1>
-      <p class="lp-page-lead">Academic and professional summary. A public-safe PDF can be placed at <code>files/CV_Faris.pdf</code> to enable direct download/preview.</p>
-    </div>
-    <a class="lp-contact__btn lp-contact__btn--primary" href="{{ '/files/CV_Faris.pdf' | relative_url }}" download><i class="fa-solid fa-download" aria-hidden="true"></i>Download CV</a>
-  </div>
-</section>
-
-<section class="lp-section">
-  <div class="lp-card lp-section__inner">
-    <h2 class="lp-section__heading"><span aria-hidden="true"><i class="fa-solid fa-file-pdf"></i></span> PDF Preview</h2>
-    <div class="lp-empty-note">If the PDF is not available yet, add a public-safe file named <code>CV_Faris.pdf</code> inside <code>files/</code>. The download button and embed below will use it automatically.</div>
-    <div style="margin-top:16px;">
-      <iframe class="lp-cv-frame" src="{{ '/files/CV_Faris.pdf' | relative_url }}" title="CV preview"></iframe>
+      <p class="lp-page-lead">Academic and professional summary.</p>
     </div>
   </div>
 </section>
@@ -45,6 +34,7 @@ author_profile: false
       <article class="lp-card lp-timeline__item"><div class="lp-timeline__head"><h3>Bioinformatics &amp; Cheminformatics Research Engineer</h3><span class="lp-timeline__period">Oct. 2024 — Nov. 2025</span></div><p class="lp-timeline__org">Université d'Angers — SONAS</p></article>
       <article class="lp-card lp-timeline__item"><div class="lp-timeline__head"><h3>Research Intern — Molecular Modelling &amp; Structural Bioinformatics</h3><span class="lp-timeline__period">Mar. 2024 — Sep. 2024</span></div><p class="lp-timeline__org">CNRS / Université Paris Cité · Unité BFA</p></article>
       <article class="lp-card lp-timeline__item"><div class="lp-timeline__head"><h3>Doctoral Researcher &amp; University Teaching (ATER)</h3><span class="lp-timeline__period">2021 — 2025</span></div><p class="lp-timeline__org">Université Sidi Mohamed Ben Abdellah — LIMAS</p></article>
+      <article class="lp-card lp-timeline__item"><div class="lp-timeline__head"><h3>Physics and Chemistry Teacher</h3><div class="lp-timeline__meta"><span class="lp-timeline__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span><span class="lp-timeline__period">2018–2019</span></div></div><p class="lp-timeline__org">Private School — Morocco</p><ul class="lp-bullets"><li>Taught physics and chemistry in a private educational institution.</li><li>Prepared lesson plans, teaching materials, and scientific exercises.</li><li>Assessed students’ knowledge and academic progress.</li><li>Developed communication, teaching, and scientific explanation skills.</li></ul></article>
     </div>
   </div>
 </section>

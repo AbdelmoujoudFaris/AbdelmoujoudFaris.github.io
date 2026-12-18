@@ -20,6 +20,7 @@ author_profile: false
           <h3>{{ item.role }}</h3>
           <div class="lp-timeline__meta">
             {% if item.logo and item.logo != "" %}<span class="lp-timeline__logo"><img src="{{ item.logo | relative_url }}" alt="{{ item.org }} logo" loading="lazy" /></span>{% endif %}
+            {% if item.icon == "graduation-cap" %}<span class="lp-timeline__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></span>{% endif %}
             <span class="lp-timeline__period">{{ item.period }}</span>
           </div>
         </div>

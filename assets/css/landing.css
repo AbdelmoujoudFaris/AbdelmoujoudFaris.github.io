@@ -129,6 +129,8 @@ html[data-theme="dark"] .lp-visual-frame--3d{background:linear-gradient(180deg,#
 .lp-timeline__meta{display:flex;align-items:center;gap:12px;flex:0 0 auto}
 .lp-timeline__logo{width:42px;height:42px;border:1px solid var(--card-border);background:#fff;border-radius:10px;padding:4px;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .lp-timeline__logo img{max-width:100%;max-height:100%;object-fit:contain}
+.lp-timeline__icon{width:32px;height:32px;min-width:32px;max-width:32px;flex:0 0 32px;border-radius:9px;background:var(--red-soft);color:var(--red);display:inline-flex;align-items:center;justify-content:center}
+.lp-timeline__icon svg{display:block;width:18px;height:18px;min-width:18px;max-width:18px;min-height:18px;max-height:18px;flex:0 0 18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .lp-timeline__period{font-size:0.82rem;font-weight:700;color:var(--red);white-space:nowrap}
 .lp-timeline__org{margin:8px 0 0;color:var(--muted);font-size:0.92rem;line-height:1.6}
 .lp-timeline__item ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}
@@ -234,6 +236,9 @@ body.lp-page .page__footer footer{max-width:var(--max);margin:0 auto;padding:24p
 
 /* Multipage additions */
 .lp-hero__actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.lp-hero__actions .lp-contact__btn{font-size:0.88rem;line-height:1.2}
+.lp-hero__actions .lp-contact__btn--primary{background:#8B1C25;color:#fff;border-color:#8B1C25;opacity:1;visibility:visible}
+.lp-hero__actions .lp-contact__btn--primary span{color:#fff}
 .lp-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .lp-metric{padding:14px;border:1px solid var(--card-border);border-radius:12px;background:var(--bg)}
 .lp-metric strong{display:block;font-size:1.35rem;color:var(--red);line-height:1.1;margin-bottom:4px}
