@@ -16,6 +16,7 @@ description: &description >
 url: "https://AbdelmoujoudFaris.github.io"
 baseurl: ""
 repository: "AbdelmoujoudFaris/AbdelmoujoudFaris.github.io"
+asset_version: "20261218-1"
 
 # --------------- Site Author (left-hand sidebar) -----------
 author:

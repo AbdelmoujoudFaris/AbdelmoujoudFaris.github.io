@@ -44,9 +44,11 @@
   var collapsed = storage.get(keys.collapsed) !== "false";
 
   var basePath = root.getAttribute("data-base-path") || "";
+  var assetVersion = root.getAttribute("data-asset-version") || "";
+  var assetQuery = assetVersion ? "?v=" + encodeURIComponent(assetVersion) : "";
   var trackNames = ["sound.mp3", "sound1.mp3", "sound2.mp3", "sound3.mp3"];
   var tracks = trackNames.map(function (name) {
-    return basePath + "/assets/audio/" + name;
+    return basePath + "/assets/audio/" + name + assetQuery;
   });
 
   var failedTracks = {};

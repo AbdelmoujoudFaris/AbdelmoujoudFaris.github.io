@@ -1,8 +1,8 @@
-<script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
+<script type="module" src="{{ base_path }}/assets/js/main.min.js?v={{ site.asset_version }}"></script>
 
 {% include analytics.html %}
 
 {% include comments-providers/scripts.html %}
 
 {% include audio-player.html %}
-<script src="{{ '/assets/js/audio-player.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/audio-player.js' | relative_url }}?v={{ site.asset_version }}" defer></script>

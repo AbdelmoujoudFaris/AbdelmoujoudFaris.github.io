@@ -10,7 +10,7 @@ layout: compress
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ '/assets/css/landing.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/landing.css' | relative_url }}?v={{ site.asset_version }}">
   </head>
   <body class="lp-page">
     {% include browser-upgrade.html %}
@@ -32,6 +32,6 @@ layout: compress
 
     {% include scripts.html %}
     <script src="https://3Dmol.org/build/3Dmol-min.js"></script>
-    <script src="{{ '/assets/js/landing.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/landing.js' | relative_url }}?v={{ site.asset_version }}"></script>
   </body>
 </html>
